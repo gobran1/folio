@@ -1,0 +1,2 @@
+import{S as r,j as t,t as n}from"./index-41858b35.js";const c=()=>t.jsx("div",{className:"flex flex-row justify-center items-center flex-wrap gap-8",children:n.map((e,s)=>{const a=e.name||e.title;return t.jsx("div",{title:a,className:`h-28 w-28 rounded-full bg-[#fff8eb] flex items-center justify-center shadow-card
+                              transition-transform duration-300 hover:-translate-y-2 hover:scale-105`,children:t.jsx("img",{src:e.icon,alt:a,loading:"lazy",decoding:"async",className:"h-14 w-14 object-contain"})},`tech-${s}`)})}),l=r(c,"tech");export{l as default};
