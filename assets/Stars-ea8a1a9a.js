@@ -1,4 +1,4 @@
-import{r as a,j as m}from"./index-41858b35.js";import{_ as v,a as G,u as x,D as d,M as D,V as W,b as z,C as I,P as V}from"./Preload-8b643134.js";function _(e){return function(r){e.forEach(function(t){typeof t=="function"?t(r):t!=null&&(t.current=r)})}}class k extends G{constructor(r){super(r),this.onBeforeCompile=(t,n)=>{const{isWebGL2:o}=n.capabilities;t.fragmentShader=t.fragmentShader.replace("#include <output_fragment>",`
+import{r as a,j as m}from"./index-501d82de.js";import{_ as v,a as G,u as x,D as d,M as D,V as W,b as z,C as I,P as V}from"./Preload-e91ce599.js";function _(e){return function(r){e.forEach(function(t){typeof t=="function"?t(r):t!=null&&(t.current=r)})}}class k extends G{constructor(r){super(r),this.onBeforeCompile=(t,n)=>{const{isWebGL2:o}=n.capabilities;t.fragmentShader=t.fragmentShader.replace("#include <output_fragment>",`
         ${o?"#include <output_fragment>":`#extension GL_OES_standard_derivatives : enable
 #include <output_fragment>`}
       vec2 cxy = 2.0 * gl_PointCoord - 1.0;
